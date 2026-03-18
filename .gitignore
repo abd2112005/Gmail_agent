@@ -1,0 +1,17 @@
+# Virtual environment
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Local environment variables / secrets
+.env
+
+# Gmail OAuth files
+token.json
+credentials/
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
